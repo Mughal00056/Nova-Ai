@@ -1,0 +1,9 @@
+{
+  "name": "Nova IDE",
+  "description": "Professional mobile Code IDE with AI assistance, terminal simulation, and GitHub sync.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
